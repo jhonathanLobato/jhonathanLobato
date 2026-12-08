@@ -1,66 +1,68 @@
-##
-
-### Saudação visitante! 👋
-Sou um profissional DevOps, apaixonado por tecnologia, automação e infraestrutura.
-- 🌌 Sou profissional DevOps.
-- 👨‍💻 Como hobby sou dev web.
-- 🔭 Fique a vontade para ver meus projetos.
-- 🧙🏻 "Pois um mago nunca se atrasa, nem se adianta, ele chega exatamente quando pretende chegar."
-
-##
-
-### 🚀 Tech Stack - DevOps Tools
-<div style="display: inline-block">
-  <code><img width="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" title="LINUX"/></code>
-  <code><img width="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" title="GIT"/></code>
-  <code><img width="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" title="PYTHON"/></code>
-  <code><img width="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" title="AWS"/></code>
-  <code><img width="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" title="AZURE"/></code>
-  <code><img width="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" title="DOCKER"/></code>
-  <code><img width="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" title="KUBERNETES"/></code>
-  <code><img width="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" title="GITHUB ACTIONS"/></code>
-  <code><img width="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/terraform/terraform-original.svg" title="TERRAFORM"/></code>
-  <code><img width="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ansible/ansible-original.svg" title="Ansible"/></code>
-  <code><img width="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prometheus/prometheus-original.svg" title="Prometheus"/></code>
-  <code><img width="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/grafana/grafana-original.svg" title="Grafana"/></code>
-</div>
-
-##
-
-### 🎨 Além do DevOps, também desenvolvo!
-Gosto de programar e construir aplicações, seja para automatizar tarefas, criar ferramentas para DevOps ou apenas por desafio. Tenho experiência com as seguintes tecnologias:
-<div>
-  <code><img width="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" title = "HTML"/></code>
-  <code><img width="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" title = "CSS"/></code>
-  <code><img width="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg" title = "SASS"/></code>
-  <code><img width="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" title = "TAILWINDCSS"/></code>
-  <code><img width="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" title = "JAVASCRIPT"/></code>
-  <code><img width="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" title = "POSTGRESQL"/></code>
-</div>
-  
-##
-
-### 📬 Entre em Contato
-Se quiser trocar uma ideia sobre **DevOps, desenvolvimento ou até sobre aquela citação do Gandalf 👆**, sinta-se à vontade para me chamar! 😄🚀  
-<div>
-  <a href="mailto:jhonathan.lobato@proton.me">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank">
-  </a>
-  <a href="https://www.linkedin.com/in/jhonathan-lobato/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
-  </a>
-</div>
-
-### 🌐 Meu Portfólio
-Confira meus projetos e mais sobre o que faço no meu portfólio online!  
-👉 [**Acesse meu portfólio aqui**](https://jhonathanlobato.netlify.app/)
-
-##
-
-### 📊 GitHub Stats 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:3d59a1&height=180&section=header&text=Jhonathan%20Lobato&fontSize=42&fontColor=c0caf5&fontAlignY=38&desc=DevOps%20%7C%20Infraestrutura%20e%20Cloud&descSize=18&descAlignY=58" alt="Jhonathan Lobato"/>
+ 
 <div align="center">
-  <a href="https://github.com/jhonathanLobato">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=jhonathanLobato&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jhonathanLobato&layout=compact&langs_count=7&theme=tokyonight"/>
-  </a>
+ 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Infraestrutura+como+C%C3%B3digo+na+AWS;CI%2FCD+com+deploy+e+rollback+automatizados;Observabilidade+com+Prometheus+e+Grafana;Seguran%C3%A7a+com+foco+em+defesa" alt="Áreas de atuação"/>
+ 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://www.linkedin.com/in/jhonathan-lobato/)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-1a1b27?style=for-the-badge&logo=netlify&logoColor=7aa2f7)](https://jhonathanlobato.netlify.app/)
+[![Blog](https://img.shields.io/badge/Blog-1a1b27?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/jhonathanlobato)
+[![Email](https://img.shields.io/badge/Email-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:jhonathan.lobato@proton.me)
+ 
 </div>
+ 
+## 🧭 Sobre mim
+ 
+Engenheiro **DevOps** com foco em **infraestrutura e cloud**. Desenho, automatizo e opero ambientes AWS em produção, do provisionamento com Terraform até o deploy, o monitoramento e a resposta a incidentes. Levo para o dia a dia uma visão de **segurança defensiva**: ambientes reproduzíveis, acesso mínimo e visibilidade do que acontece em produção.
+ 
+## 🏆 Destaques
+ 
+| | |
+|---|---|
+| ☁️ **Infra do zero** | Projetei e implantei toda a infraestrutura AWS de uma empresa: VPC, EC2, Auto Scaling, RDS, S3 e Route 53 |
+| 🚀 **Deploy sem medo** | Pipelines em GitHub Actions e CodeDeploy com rollback automático, acabando com deploys manuais em produção |
+| 🔀 **Migração** | Levei o versionamento de SVN para GitHub, base para todo o fluxo de CI/CD |
+| 📈 **Observabilidade** | Monitoramento e dashboards com Prometheus e Grafana |
+| 🛡️ **Operação** | Automação de rotinas com Shell e Python e resposta a incidentes em produção |
+ 
+## 🛠️ Stack
+ 
+<div align="center">
+ 
+**Cloud e IaC**<br/>
+<img src="https://skillicons.dev/icons?i=aws,azure,terraform,ansible&theme=dark" alt="AWS, Azure, Terraform, Ansible"/>
+ 
+**Containers e CI/CD**<br/>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,git&theme=dark" alt="Docker, Kubernetes, GitHub Actions, Git"/>
+ 
+**Sistemas, automação e observabilidade**<br/>
+<img src="https://skillicons.dev/icons?i=linux,bash,python,prometheus,grafana&theme=dark" alt="Linux, Bash, Python, Prometheus, Grafana"/>
+ 
+</div>
+ 
+## 📌 Projetos de Destaque
+ 
+| Repositório | O que tem lá |
+|---|---|
+| 🧩 [**devops-labs**](https://github.com/jhonathanLobato/devops-labs) | Hub com projetos DevOps completos de ponta a ponta |
+| 🏗️ [**terraform-lab**](https://github.com/jhonathanLobato/terraform-lab) | Infraestrutura AWS provisionada com Terraform |
+| 🐳 [**docker-lab**](https://github.com/jhonathanLobato/docker-lab) | Build de imagens e orquestração de múltiplos serviços |
+| ⚙️ [**ansible-lab**](https://github.com/jhonathanLobato/ansible-lab) | Automação de configuração e provisionamento |
+ 
+## 📊 GitHub
+ 
+<div align="center">
+  <img height="165" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="Estatísticas do GitHub"/>
+  <img height="165" src="https://streak-stats.demolab.com?user=jhonathanLobato&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições"/>
+</div>
+ 
+<br/>
+ 
+<div align="center">
+ 
+*🧙🏻 "Um mago nunca se atrasa, nem se adianta. Ele chega exatamente quando pretende chegar."*
+ 
+</div>
+ 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3d59a1,100:1a1b27&height=100&section=footer" alt=""/>
+ 
